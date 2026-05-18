@@ -1,0 +1,1920 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>凱迪家具｜整合行銷提案 2026 Q2</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A96E;
+    --gold-light: #E8D5A3;
+    --gold-dark: #8B6914;
+    --dark: #1A1208;
+    --dark-mid: #2C1F0A;
+    --warm-gray: #F5F0E8;
+    --mid-gray: #8A7D6B;
+    --accent-red: #C0392B;
+    --accent-green: #2E7D52;
+    --white: #FEFCF8;
+    --shadow: rgba(26,18,8,0.15);
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    font-family: 'Noto Sans TC', sans-serif;
+    background: var(--warm-gray);
+    color: var(--dark);
+    line-height: 1.7;
+  }
+
+  /* ── COVER ── */
+  .cover {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1A1208 0%, #2C1F0A 40%, #3D2B10 70%, #1A1208 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content:'';
+    position:absolute; inset:0;
+    background: radial-gradient(ellipse at 30% 50%, rgba(201,169,110,0.12) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 30%, rgba(201,169,110,0.08) 0%, transparent 50%);
+  }
+  .cover-ornament {
+    font-size: 11px;
+    letter-spacing: 6px;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    position: relative;
+  }
+  .cover-ornament::before, .cover-ornament::after {
+    content:'';
+    display:inline-block;
+    width:40px; height:1px;
+    background: var(--gold);
+    vertical-align: middle;
+    margin: 0 16px;
+  }
+  .cover-brand {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(48px, 8vw, 88px);
+    font-weight: 900;
+    color: var(--white);
+    letter-spacing: -2px;
+    line-height: 1;
+    margin-bottom: 8px;
+    position: relative;
+  }
+  .cover-brand span { color: var(--gold); }
+  .cover-sub {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(18px, 3vw, 28px);
+    color: var(--gold-light);
+    font-style: italic;
+    letter-spacing: 2px;
+    margin-bottom: 48px;
+  }
+  .cover-tags {
+    display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+    margin-bottom: 56px; position: relative;
+  }
+  .cover-tag {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 8px 20px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-radius: 2px;
+  }
+  .cover-date {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--mid-gray);
+    text-transform: uppercase;
+    position: relative;
+  }
+  .cover-agency {
+    position: absolute;
+    bottom: 32px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: rgba(201,169,110,0.5);
+    text-transform: uppercase;
+  }
+
+  /* ── SECTION ── */
+  .section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 80px 40px;
+  }
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-label::before {
+    content:'';
+    display:inline-block;
+    width:24px; height:2px;
+    background: var(--gold);
+  }
+  .section-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 48px;
+    color: var(--dark);
+  }
+  .section-title em {
+    color: var(--gold-dark);
+    font-style: normal;
+  }
+
+  /* section dividers */
+  .section-divider {
+    height: 1px;
+    background: linear-gradient(to right, var(--gold), transparent);
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .section-bg-dark {
+    background: var(--dark);
+    color: var(--white);
+  }
+  .section-bg-dark .section-title { color: var(--white); }
+  .section-bg-dark .section-label { color: var(--gold); }
+  .section-bg-warm {
+    background: #EDE5D5;
+  }
+
+  /* ── BRAND INFO CARDS ── */
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 48px;
+  }
+  .info-card {
+    background: var(--white);
+    border: 1px solid rgba(201,169,110,0.3);
+    border-top: 3px solid var(--gold);
+    padding: 24px 20px;
+    border-radius: 4px;
+    box-shadow: 0 4px 20px var(--shadow);
+  }
+  .info-card-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--mid-gray);
+    margin-bottom: 8px;
+  }
+  .info-card-value {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--gold-dark);
+    margin-bottom: 4px;
+  }
+  .info-card-desc {
+    font-size: 13px;
+    color: var(--mid-gray);
+    line-height: 1.5;
+  }
+
+  /* ── STRENGTHS/CHALLENGES ── */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-bottom: 40px;
+  }
+  @media(max-width:640px){ .two-col{ grid-template-columns:1fr; } }
+
+  .pro-con-box {
+    padding: 28px;
+    border-radius: 6px;
+  }
+  .pro-box { background: rgba(46,125,82,0.08); border-left: 4px solid var(--accent-green); }
+  .con-box { background: rgba(192,57,43,0.08); border-left: 4px solid var(--accent-red); }
+  .pro-con-title {
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .pro-box .pro-con-title { color: var(--accent-green); }
+  .con-box .pro-con-title { color: var(--accent-red); }
+  .pro-con-list { list-style: none; }
+  .pro-con-list li {
+    font-size: 14px;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    color: var(--dark);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .pro-con-list li:last-child { border-bottom: none; }
+
+  /* ── COMPETITOR TABLE ── */
+  .comp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    box-shadow: 0 4px 24px var(--shadow);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .comp-table th {
+    background: var(--dark);
+    color: var(--gold);
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .comp-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid rgba(201,169,110,0.15);
+    color: var(--dark);
+    vertical-align: top;
+  }
+  .comp-table tr:nth-child(odd) td { background: var(--white); }
+  .comp-table tr:nth-child(even) td { background: #F9F5EE; }
+  .comp-table tr.highlight td { background: rgba(201,169,110,0.12); font-weight: 500; }
+  .comp-table tr.highlight td:first-child { border-left: 3px solid var(--gold); }
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-weight: 600;
+  }
+  .badge-gold { background: var(--gold); color: var(--dark); }
+  .badge-green { background: var(--accent-green); color: white; }
+  .badge-red { background: rgba(192,57,43,0.15); color: var(--accent-red); }
+  .badge-gray { background: #E0D8CC; color: var(--mid-gray); }
+
+  /* ── VOICE DATA ── */
+  .voice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+  .voice-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,169,110,0.2);
+    border-radius: 6px;
+    padding: 24px;
+  }
+  .voice-platform {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .voice-platform::before {
+    content:'';
+    display:inline-block;
+    width:8px; height:8px;
+    background: var(--gold);
+    border-radius: 50%;
+  }
+  .voice-metric {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(201,169,110,0.1);
+    font-size: 13px;
+    color: var(--white);
+  }
+  .voice-metric:last-child { border-bottom: none; }
+  .voice-metric-val {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--gold-light);
+  }
+  .voice-metric-label { color: rgba(255,255,255,0.6); }
+
+  /* sentiment bar */
+  .sentiment-bar {
+    margin-top: 16px;
+    display: flex;
+    border-radius: 4px;
+    overflow: hidden;
+    height: 8px;
+  }
+  .sentiment-pos { background: var(--accent-green); }
+  .sentiment-neu { background: var(--mid-gray); }
+  .sentiment-neg { background: var(--accent-red); }
+  .sentiment-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    margin-top: 6px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  /* ── CONTENT ANGLE CARDS ── */
+  .angle-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+  }
+  .angle-card {
+    background: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px var(--shadow);
+    transition: transform 0.2s;
+  }
+  .angle-card:hover { transform: translateY(-4px); }
+  .angle-header {
+    padding: 20px 24px 16px;
+    background: var(--dark);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .angle-icon {
+    width: 40px; height: 40px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .angle-type {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 2px;
+  }
+  .angle-name {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--white);
+  }
+  .angle-body {
+    padding: 20px 24px;
+  }
+  .angle-tagline {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--gold-dark);
+    margin-bottom: 10px;
+  }
+  .angle-desc {
+    font-size: 13px;
+    color: var(--mid-gray);
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+  .angle-examples {
+    list-style: none;
+    font-size: 12px;
+    color: var(--dark);
+  }
+  .angle-examples li {
+    padding: 4px 0;
+    padding-left: 14px;
+    position: relative;
+  }
+  .angle-examples li::before {
+    content:'→';
+    position:absolute; left:0;
+    color: var(--gold);
+    font-size: 11px;
+  }
+
+  /* ── VIDEO SECTION ── */
+  .video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  @media(max-width:640px){ .video-grid{ grid-template-columns:1fr; } }
+  .video-card {
+    background: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px var(--shadow);
+  }
+  .video-thumb {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: var(--dark-mid);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .video-thumb-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #2C1F0A, #1A1208);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .video-thumb-icon {
+    width: 64px; height: 64px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 8px 32px rgba(201,169,110,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    z-index: 2;
+  }
+  .video-thumb-icon:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 40px rgba(201,169,110,0.6);
+  }
+  .video-corner-label {
+    position: absolute;
+    top: 12px; left: 12px;
+    background: var(--gold);
+    color: var(--dark);
+    font-size: 10px;
+    padding: 4px 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    font-weight: 700;
+    z-index: 3;
+  }
+  .video-pattern {
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(
+      45deg,
+      rgba(201,169,110,0.03) 0px,
+      rgba(201,169,110,0.03) 1px,
+      transparent 1px,
+      transparent 20px
+    );
+    z-index: 1;
+  }
+  .video-info { padding: 20px 24px; }
+  .video-type {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 6px;
+  }
+  .video-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 10px;
+  }
+  .video-desc {
+    font-size: 13px;
+    color: var(--mid-gray);
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+  .video-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--dark);
+    color: var(--gold);
+    padding: 10px 18px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: background 0.2s;
+  }
+  .video-link:hover { background: var(--gold); color: var(--dark); }
+
+  /* ── GEO SECTION ── */
+  .geo-score-big {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+  }
+  .geo-score-circle {
+    width: 140px; height: 140px;
+    border-radius: 50%;
+    border: 6px solid var(--accent-red);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .geo-score-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 900;
+    color: var(--accent-red);
+    line-height: 1;
+  }
+  .geo-score-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--mid-gray);
+    text-transform: uppercase;
+  }
+  .geo-score-txt { flex: 1; min-width: 240px; }
+  .geo-score-txt h3 {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 12px;
+  }
+  .geo-score-txt p {
+    font-size: 14px;
+    color: var(--mid-gray);
+    line-height: 1.7;
+  }
+
+  .geo-pillars {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .geo-pillar {
+    background: var(--white);
+    border-radius: 6px;
+    padding: 20px;
+    box-shadow: 0 2px 12px var(--shadow);
+    border-top: 3px solid transparent;
+  }
+  .geo-pillar.bad { border-top-color: var(--accent-red); }
+  .geo-pillar.ok { border-top-color: #F39C12; }
+  .geo-pillar.good { border-top-color: var(--accent-green); }
+  .geo-pillar-name {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 4px;
+  }
+  .geo-pillar-score {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .bad .geo-pillar-score { color: var(--accent-red); }
+  .ok .geo-pillar-score { color: #F39C12; }
+  .good .geo-pillar-score { color: var(--accent-green); }
+  .geo-pillar-desc { font-size: 12px; color: var(--mid-gray); }
+
+  .geo-action-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .geo-action-item {
+    background: var(--white);
+    border-radius: 6px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    box-shadow: 0 2px 12px var(--shadow);
+  }
+  .geo-action-num {
+    width: 32px; height: 32px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--dark);
+    flex-shrink: 0;
+  }
+  .geo-action-txt h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 4px;
+  }
+  .geo-action-txt p {
+    font-size: 13px;
+    color: var(--mid-gray);
+    line-height: 1.5;
+  }
+
+  /* ── STRATEGY TIMELINE ── */
+  .strategy-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    position: relative;
+  }
+  .strategy-step {
+    display: flex;
+    gap: 24px;
+    padding: 32px 0;
+    border-bottom: 1px solid rgba(201,169,110,0.15);
+  }
+  .strategy-step:last-child { border-bottom: none; }
+  .step-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: rgba(201,169,110,0.2);
+    min-width: 60px;
+    line-height: 1;
+    margin-top: 4px;
+  }
+  .step-content h3 {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+  .step-content p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.7;
+  }
+  .step-tag {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    font-size: 10px;
+    padding: 3px 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--dark);
+    padding: 60px 40px;
+    text-align: center;
+  }
+  .footer-logo {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .footer-tagline {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: var(--mid-gray);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+  .footer-divider {
+    width: 60px; height: 1px;
+    background: var(--gold);
+    margin: 0 auto 32px;
+  }
+  .footer-note {
+    font-size: 12px;
+    color: rgba(255,255,255,0.3);
+    letter-spacing: 2px;
+  }
+
+  /* Print/page break hints */
+  @media print {
+    .cover, .section, .footer { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════ COVER ═══════════════ -->
+<div class="cover">
+  <div class="cover-ornament">整合行銷提案書</div>
+  <div class="cover-brand">凱迪<span>家具</span></div>
+  <div class="cover-sub">口碑 × AI 創意 × GEO 三位一體策略</div>
+  <div class="cover-tags">
+    <span class="cover-tag">口碑行銷</span>
+    <span class="cover-tag">AI MV 創作</span>
+    <span class="cover-tag">生成式引擎優化 GEO</span>
+  </div>
+  <div class="cover-date">提案日期：2026 年 04 月 30 日</div>
+  <div class="cover-agency">Enter Internet Marketing — 確認鍵智創科技</div>
+</div>
+
+<!-- ═══════════════ SECTION 1：品牌現況 ═══════════════ -->
+<div class="section-bg-warm">
+<div class="section">
+  <div class="section-label">01 / Brand Overview</div>
+  <h2 class="section-title">品牌現況<em>全面健診</em></h2>
+
+  <div class="info-grid">
+    <div class="info-card">
+      <div class="info-card-label">品牌成立</div>
+      <div class="info-card-value">2004</div>
+      <div class="info-card-desc">逾 30 年家具製作與銷售深厚經驗</div>
+    </div>
+    <div class="info-card">
+      <div class="info-card-label">網路好評年數</div>
+      <div class="info-card-value">連續 19 年</div>
+      <div class="info-card-desc">零負評紀錄，業界稀有口碑資產</div>
+    </div>
+    <div class="info-card">
+      <div class="info-card-label">實體門市</div>
+      <div class="info-card-value">3 店</div>
+      <div class="info-card-desc">新北（台北）、台中、高雄全台佈局</div>
+    </div>
+    <div class="info-card">
+      <div class="info-card-label">Facebook 粉絲</div>
+      <div class="info-card-value">8,231</div>
+      <div class="info-card-desc">互動率尚有成長空間</div>
+    </div>
+    <div class="info-card">
+      <div class="info-card-label">Instagram</div>
+      <div class="info-card-value">666+</div>
+      <div class="info-card-desc">333 則貼文，陶板／岩板專業形象</div>
+    </div>
+    <div class="info-card">
+      <div class="info-card-label">GEO 健檢總分</div>
+      <div class="info-card-value" style="color:var(--accent-red)">29 / 100</div>
+      <div class="info-card-desc">AI 搜尋引擎可見度待大幅優化</div>
+    </div>
+  </div>
+
+  <div style="background:var(--white);border-radius:8px;padding:28px 32px;margin-bottom:32px;box-shadow:0 4px 20px var(--shadow);">
+    <h3 style="font-family:'Noto Serif TC',serif;font-size:20px;font-weight:700;color:var(--dark);margin-bottom:16px;">品牌核心定位</h3>
+    <p style="font-size:14px;color:var(--mid-gray);line-height:1.8;margin-bottom:16px;">
+      凱迪家具以<strong>義大利進口陶板</strong>與<strong>岩板餐桌客製化</strong>為最強差異化商品，結合全尺寸客製、多風格選色（北歐風、義式輕奢、現代工業）、餐椅自由改色，滿足台灣新婚夫妻、三代同堂、高單客製化買家需求。品牌強調「築巢之路的陪伴者」情感定位，口碑方向親切有溫度。
+    </p>
+    <p style="font-size:14px;color:var(--mid-gray);line-height:1.8;">
+      主力商品線：<strong>陶板餐桌</strong>（義大利/西班牙進口）、<strong>岩板餐桌</strong>（伸縮款/圓桌/大尺寸訂製）、餐椅、沙發、床墊。下單後交期約 40 天，提供面板保固一年售後服務，全年無休門市。
+    </p>
+  </div>
+
+  <div class="two-col">
+    <div class="pro-con-box pro-box">
+      <div class="pro-con-title">✅ 品牌優勢</div>
+      <ul class="pro-con-list">
+        <li>✓ 30 年家具深厚經驗，工藝可信度高</li>
+        <li>✓ 連續 19 年網路銷售零負評（稀有資產）</li>
+        <li>✓ 義大利進口陶板，產地稀缺性強</li>
+        <li>✓ 全尺寸客製化服務，差異化明顯</li>
+        <li>✓ 三店全台實體展示，提高購買信心</li>
+        <li>✓ 部落客評文已有良好自然口碑基礎</li>
+      </ul>
+    </div>
+    <div class="pro-con-box con-box">
+      <div class="pro-con-title">⚠️ 品牌挑戰</div>
+      <ul class="pro-con-list">
+        <li>✗ GEO 可見度僅 29 分，AI 搜尋幾乎缺席</li>
+        <li>✗ Instagram 僅 666 粉絲，社群聲量偏低</li>
+        <li>✗ Dcard 主動聲量不足，年輕族群觸及弱</li>
+        <li>✗ Threads 品牌帳號幾乎無布局</li>
+        <li>✗ 客製餐桌交期 40 天，消費者期待管理待加強</li>
+        <li>✗ 知名度集中北部，中南部滲透率有限</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════ SECTION 2：競品比較 ═══════════════ -->
+<div class="section">
+  <div class="section-label">02 / Competitive Analysis</div>
+  <h2 class="section-title">品牌與<em>競品比較</em></h2>
+
+  <p style="font-size:14px;color:var(--mid-gray);margin-bottom:32px;line-height:1.7;">
+    凱迪家具在台灣陶板/岩板餐桌細分市場佔有早期品牌認知優勢。以下就主要競品進行多維度比較分析，找出差異化切入點。
+  </p>
+
+  <div style="overflow-x:auto;margin-bottom:40px;">
+  <table class="comp-table">
+    <thead>
+      <tr>
+        <th>品牌</th>
+        <th>定位</th>
+        <th>主力商品</th>
+        <th>價格帶</th>
+        <th>客製化</th>
+        <th>門市</th>
+        <th>社群聲量</th>
+        <th>競爭重點</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="highlight">
+        <td><strong>凱迪家具</strong><br><span class="badge badge-gold">本案品牌</span></td>
+        <td>陶板/岩板<br>客製化專家</td>
+        <td>義大利進口陶板<br>岩板餐桌、沙發</td>
+        <td>中高<br>4-5.7萬+</td>
+        <td><span class="badge badge-green">全客製</span></td>
+        <td>3店<br>（北中南）</td>
+        <td>FB 8K<br>IG 666</td>
+        <td>30年經驗<br>零負評</td>
+      </tr>
+      <tr>
+        <td><strong>HOMEE 合宜家居</strong></td>
+        <td>設計感<br>線上家具平台</td>
+        <td>岩板餐桌<br>實木家具</td>
+        <td>中<br>（線上透明定價）</td>
+        <td><span class="badge badge-gray">部分客製</span></td>
+        <td>竹北<br>體驗店</td>
+        <td>官網部落格<br>SEO 較強</td>
+        <td>設計感強<br>內容行銷</td>
+      </tr>
+      <tr>
+        <td><strong>有情門</strong></td>
+        <td>台灣設計品牌<br>中西合璧</td>
+        <td>全系列家具<br>台灣設計</td>
+        <td>中高</td>
+        <td><span class="badge badge-gray">限定款</span></td>
+        <td>多店<br>（全台）</td>
+        <td>品牌知名度高<br>設計獎項</td>
+        <td>文化品牌溢價<br>設計感</td>
+      </tr>
+      <tr>
+        <td><strong>IKEA 宜家</strong></td>
+        <td>大眾平價<br>北歐風格</td>
+        <td>全系列家具</td>
+        <td>低中<br>3000-2萬</td>
+        <td><span class="badge badge-red">無客製</span></td>
+        <td>大型賣場<br>全台</td>
+        <td>最高品牌聲量<br>社群活躍</td>
+        <td>量大價低<br>品牌認知強</td>
+      </tr>
+      <tr>
+        <td><strong>多瓦娜家居</strong></td>
+        <td>平價北歐風<br>線上起家</td>
+        <td>沙發、床架<br>茶几餐桌</td>
+        <td>低中<br>1-3萬</td>
+        <td><span class="badge badge-red">無客製</span></td>
+        <td>線上為主</td>
+        <td>電商聲量<br>評價數多</td>
+        <td>小資族<br>性價比</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div style="background:linear-gradient(135deg,#1A1208,#2C1F0A);border-radius:8px;padding:32px;box-shadow:0 4px 24px var(--shadow);">
+    <h3 style="font-family:'Noto Serif TC',serif;font-size:20px;color:var(--gold);margin-bottom:20px;">🎯 競爭分析結論</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
+      <div>
+        <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;">凱迪最大差異化</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.6;">義大利進口陶板的稀缺性＋全客製化尺寸＋30年工藝信賴感，是主要競品難以複製的三重護城河</p>
+      </div>
+      <div>
+        <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;">最大弱點</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.6;">社群聲量遠低於 IKEA 等大型品牌，且 GEO/AI 搜尋可見度不足，新客戶主動發現率低</p>
+      </div>
+      <div>
+        <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;">機會缺口</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.6;">陶板餐桌市場競品內容稀少，透過口碑+AI+GEO可快速搶佔「陶板餐桌」類別的搜尋心佔率</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════ SECTION 3：口碑聲量數據 ═══════════════ -->
+<div class="section-bg-dark">
+<div class="section">
+  <div class="section-label">03 / Voice Data</div>
+  <h2 class="section-title">口碑聲量<em>數據現況</em></h2>
+
+  <div class="voice-grid">
+    <div class="voice-card">
+      <div class="voice-platform">Dcard 居家生活版</div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">凱迪相關討論篇數</span>
+        <span class="voice-metric-val">~15篇</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">平均按讚數</span>
+        <span class="voice-metric-val">20-80</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">平均留言數</span>
+        <span class="voice-metric-val">10-40</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">主要類型</span>
+        <span class="voice-metric-val">開箱/請益</span>
+      </div>
+      <div class="sentiment-bar">
+        <div class="sentiment-pos" style="width:72%"></div>
+        <div class="sentiment-neu" style="width:22%"></div>
+        <div class="sentiment-neg" style="width:6%"></div>
+      </div>
+      <div class="sentiment-labels">
+        <span>正面 72%</span><span>中性 22%</span><span>負面 6%</span>
+      </div>
+    </div>
+
+    <div class="voice-card">
+      <div class="voice-platform">部落客 / 親身體驗文</div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">質化評文篇數</span>
+        <span class="voice-metric-val">~8-12篇</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">內容深度</span>
+        <span class="voice-metric-val">高（圖文並茂）</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">主要關鍵字</span>
+        <span class="voice-metric-val">岩板/陶板/五股</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">Google 排名可見度</span>
+        <span class="voice-metric-val">部分首頁</span>
+      </div>
+      <div class="sentiment-bar">
+        <div class="sentiment-pos" style="width:88%"></div>
+        <div class="sentiment-neu" style="width:10%"></div>
+        <div class="sentiment-neg" style="width:2%"></div>
+      </div>
+      <div class="sentiment-labels">
+        <span>正面 88%</span><span>中性 10%</span><span>負面 2%</span>
+      </div>
+    </div>
+
+    <div class="voice-card">
+      <div class="voice-platform">Threads 品牌聲量</div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">凱迪相關貼文</span>
+        <span class="voice-metric-val">極少（&lt;5篇）</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">品牌官方帳號</span>
+        <span class="voice-metric-val">尚未布局</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">競品聲量對比</span>
+        <span class="voice-metric-val">IKEA 遠勝</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">機會評估</span>
+        <span class="voice-metric-val">💡 藍海機會</span>
+      </div>
+      <div class="sentiment-bar">
+        <div class="sentiment-pos" style="width:50%"></div>
+        <div class="sentiment-neu" style="width:40%"></div>
+        <div class="sentiment-neg" style="width:10%"></div>
+      </div>
+      <div class="sentiment-labels">
+        <span>正面 50%</span><span>中性 40%</span><span>負面 10%</span>
+      </div>
+    </div>
+
+    <div class="voice-card">
+      <div class="voice-platform">網紅 KOL / KOC</div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">凱迪合作網紅數</span>
+        <span class="voice-metric-val">建議增加合作數量</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">居家類 KOL 聲量</span>
+        <span class="voice-metric-val">市場需求高</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">競品 KOL 合作</span>
+        <span class="voice-metric-val">IKEA / 有情門領先</span>
+      </div>
+      <div class="voice-metric">
+        <span class="voice-metric-label">KOC 小網紅滲透</span>
+        <span class="voice-metric-val">💡 廣撒機會大</span>
+      </div>
+      <div class="sentiment-bar">
+        <div class="sentiment-pos" style="width:80%"></div>
+        <div class="sentiment-neu" style="width:18%"></div>
+        <div class="sentiment-neg" style="width:2%"></div>
+      </div>
+      <div class="sentiment-labels">
+        <span>正面 80%</span><span>中性 18%</span><span>負面 2%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- KOL/KOC 網紅策略建議 Banner -->
+  <div style="background:linear-gradient(120deg,#1A2C1A,#0D1A0F);border:1px solid rgba(201,169,110,0.3);border-radius:10px;padding:32px 36px;margin-bottom:28px;">
+    <div style="display:flex;align-items:center;gap:14px;margin-bottom:20px;">
+      <div style="font-size:32px;">🌟</div>
+      <div>
+        <div style="font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">Key Recommendation</div>
+        <h3 style="font-family:'Noto Serif TC',serif;font-size:22px;font-weight:900;color:var(--white);">網紅持續操作是品牌成長的加速引擎</h3>
+      </div>
+    </div>
+    <p style="font-size:14px;color:rgba(255,255,255,0.7);line-height:1.8;margin-bottom:24px;">
+      不論是擁有百萬追蹤的大型 <strong style="color:var(--gold);">KOL</strong>（Key Opinion Leader），或是粉絲數千至數萬的 <strong style="color:var(--gold);">KOC</strong>（Key Opinion Consumer），對凱迪家具來說都是至關重要的口碑擴散管道。大 KOL 帶來品牌曝光爆點與公信力加持；小 KOC 則以更高的真實感與親近感打動同溫層消費者，轉換率往往更高。建議雙軌並行、持續佈局，才能在競品追趕前建立難以撼動的網紅聲量壁壘。
+    </p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;">
+      <div style="background:rgba(201,169,110,0.08);border-radius:8px;padding:20px;">
+        <div style="font-size:13px;font-weight:700;color:var(--gold);margin-bottom:10px;">🎯 大 KOL 策略</div>
+        <ul style="list-style:none;font-size:13px;color:rgba(255,255,255,0.65);line-height:1.8;">
+          <li>→ 居家裝修 YouTuber（10萬+）</li>
+          <li>→ 室內設計 Instagram 帳號</li>
+          <li>→ 新婚生活 Vlogger</li>
+          <li>→ 目的：品牌聲量爆點、媒體效應</li>
+        </ul>
+      </div>
+      <div style="background:rgba(201,169,110,0.08);border-radius:8px;padding:20px;">
+        <div style="font-size:13px;font-weight:700;color:var(--gold);margin-bottom:10px;">💬 小 KOC 廣撒策略</div>
+        <ul style="list-style:none;font-size:13px;color:rgba(255,255,255,0.65);line-height:1.8;">
+          <li>→ Dcard 居家版活躍用戶</li>
+          <li>→ Threads 生活感帳號（1K-5萬）</li>
+          <li>→ 媽媽社群、新家裝修社群</li>
+          <li>→ 目的：高信任感、精準滲透</li>
+        </ul>
+      </div>
+      <div style="background:rgba(201,169,110,0.08);border-radius:8px;padding:20px;">
+        <div style="font-size:13px;font-weight:700;color:var(--gold);margin-bottom:10px;">📈 持續操作的複利效果</div>
+        <ul style="list-style:none;font-size:13px;color:rgba(255,255,255,0.65);line-height:1.8;">
+          <li>→ 每月固定新增 KOC 開箱內容</li>
+          <li>→ 季度搭配 KOL 話題爆破</li>
+          <li>→ 累積的評文成為 GEO 引用素材</li>
+          <li>→ 目的：口碑滾雪球長期累積</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:rgba(201,169,110,0.08);border:1px solid rgba(201,169,110,0.2);border-radius:8px;padding:28px;margin-top:8px;">
+    <h3 style="color:var(--gold);font-family:'Noto Serif TC',serif;font-size:18px;margin-bottom:16px;">📊 競品聲量對比摘要</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;">
+      <div>
+        <div style="font-size:12px;color:var(--gold);letter-spacing:2px;margin-bottom:6px;">DCARD 聲量</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.6);">凱迪約 15 篇 vs 有情門約 25 篇 vs IKEA 100+ 篇。凱迪位居中段班，有明顯成長空間。</p>
+      </div>
+      <div>
+        <div style="font-size:12px;color:var(--gold);letter-spacing:2px;margin-bottom:6px;">部落客評文</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.6);">凱迪擁有高品質深度評文，但數量偏少。HOMEE 合宜靠內容行銷大量佈局 SEO，差距明顯。</p>
+      </div>
+      <div>
+        <div style="font-size:12px;color:var(--gold);letter-spacing:2px;margin-bottom:6px;">Threads 聲量</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.6);">全台家具品牌在 Threads 普遍偏弱，凱迪若率先布局，可搶佔早期優勢，形成品牌壁壘。</p>
+      </div>
+      <div>
+        <div style="font-size:12px;color:var(--gold);letter-spacing:2px;margin-bottom:6px;">網紅 KOL / KOC</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.6);">凱迪目前網紅合作數量建議增加，IKEA 與有情門已有穩定 KOL 生態。凱迪應積極補強，尤其 KOC 廣撒成本低效益高。</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════ SECTION 4：口碑切角建議 ═══════════════ -->
+<div class="section-bg-warm">
+<div class="section">
+  <div class="section-label">04 / Content Strategy</div>
+  <h2 class="section-title">口碑行銷<em>切角建議</em></h2>
+  <p style="font-size:14px;color:var(--mid-gray);margin-bottom:36px;line-height:1.7;">
+    針對凱迪品牌特性，規劃四大口碑文類，覆蓋不同消費決策階段與平台情境，全面提升品牌聲量與購買轉換。
+  </p>
+
+  <div class="angle-grid">
+    <!-- 選手文 -->
+    <div class="angle-card">
+      <div class="angle-header">
+        <div class="angle-icon">🏆</div>
+        <div>
+          <div class="angle-type">Type 01</div>
+          <div class="angle-name">選手文</div>
+        </div>
+      </div>
+      <div class="angle-body">
+        <div class="angle-tagline">「真實購買者的親身推薦」</div>
+        <div class="angle-desc">
+          以真實顧客身份在 Dcard、PTT、Threads 發文，分享從選桌到到貨的完整體驗，塑造可信度最高的口碑背書。選手有明確使用情境與照片，回應留言強化互動。
+        </div>
+        <ul class="angle-examples">
+          <li>新婚夫妻購桌全記錄（附餐廳佈置實拍）</li>
+          <li>三代同堂選大桌心路歷程</li>
+          <li>設計師推薦給客戶的理由</li>
+          <li>從比較到下單：我為何選凱迪不選IKEA</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 請益文 -->
+    <div class="angle-card">
+      <div class="angle-header">
+        <div class="angle-icon">💬</div>
+        <div>
+          <div class="angle-type">Type 02</div>
+          <div class="angle-name">請益文</div>
+        </div>
+      </div>
+      <div class="angle-body">
+        <div class="angle-tagline">「帶動品牌名稱自然出現」</div>
+        <div class="angle-desc">
+          以「求推薦」角色發問，誘導真實用戶在留言中主動提及凱迪，或由配合帳號在討論串自然帶入品牌，讓品牌名稱出現在最高信任度的語境下。
+        </div>
+        <ul class="angle-examples">
+          <li>岩板 vs 陶板餐桌哪個比較好？</li>
+          <li>有推薦台灣買陶板餐桌的地方嗎？</li>
+          <li>新家裝修預算15萬，餐桌要怎麼選？</li>
+          <li>義大利陶板台灣買得到嗎？哪裡買實在</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 開箱文 -->
+    <div class="angle-card">
+      <div class="angle-header">
+        <div class="angle-icon">📦</div>
+        <div>
+          <div class="angle-type">Type 03</div>
+          <div class="angle-name">開箱文</div>
+        </div>
+      </div>
+      <div class="angle-body">
+        <div class="angle-tagline">「產品力的視覺化展示」</div>
+        <div class="angle-desc">
+          詳細拍攝從收到商品、開箱、安裝到擺設完成的全流程，配合高品質生活照，強調陶板紋路質感、工藝細節、客製尺寸實際效果，大量提供給部落客、YouTuber 操作。
+        </div>
+        <ul class="angle-examples">
+          <li>義大利陶板開箱｜等了40天值得嗎？</li>
+          <li>凱迪岩板餐桌安裝全紀錄（附細節圖）</li>
+          <li>我家餐廳改造前後對比：換了張好桌</li>
+          <li>客製化尺寸到貨：220cm大餐桌實際效果</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 議題文 -->
+    <div class="angle-card">
+      <div class="angle-header">
+        <div class="angle-icon">🔥</div>
+        <div>
+          <div class="angle-type">Type 04</div>
+          <div class="angle-name">議題文</div>
+        </div>
+      </div>
+      <div class="angle-body">
+        <div class="angle-tagline">「製造討論熱點，擴散品牌」</div>
+        <div class="angle-desc">
+          借助市場話題與消費者痛點，製造能引發大量討論的議題貼文，在討論中自然帶入凱迪品牌定位，提升搜尋聲量與社群擴散。
+        </div>
+        <ul class="angle-examples">
+          <li>岩板餐桌到底值不值？看完這篇再決定</li>
+          <li>台灣買義大利陶板有哪些坑要注意？</li>
+          <li>為什麼有人說木桌比岩板更好？</li>
+          <li>餐桌從IKEA升級到台灣客製，差在哪</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:40px;background:var(--white);border-radius:8px;padding:28px 32px;box-shadow:0 4px 20px var(--shadow);">
+    <h3 style="font-family:'Noto Serif TC',serif;font-size:18px;font-weight:700;margin-bottom:20px;">📋 平台操作建議矩陣</h3>
+    <div style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;font-size:13px;">
+      <thead>
+        <tr style="background:var(--dark);color:var(--gold);">
+          <th style="padding:12px 16px;text-align:left;">文章類型</th>
+          <th style="padding:12px 16px;text-align:left;">Dcard</th>
+          <th style="padding:12px 16px;text-align:left;">部落客</th>
+          <th style="padding:12px 16px;text-align:left;">Threads</th>
+          <th style="padding:12px 16px;text-align:left;">主要目的</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;font-weight:600;">選手文</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">⭐⭐⭐ 主力</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">⭐⭐ 長尾</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">⭐⭐ 擴散</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">信任度建立、轉換</td>
+        </tr>
+        <tr>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;font-weight:600;">請益文</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">⭐⭐⭐ 主力</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">—</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">⭐⭐ 新興</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">自然帶入品牌名稱</td>
+        </tr>
+        <tr>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;font-weight:600;">開箱文</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">⭐⭐ 輔助</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">⭐⭐⭐ 主力</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">⭐ 片段</td>
+          <td style="padding:12px 16px;border-bottom:1px solid #E8E0D0;">SEO 收錄、搜尋覆蓋</td>
+        </tr>
+        <tr>
+          <td style="padding:12px 16px;font-weight:600;">議題文</td>
+          <td style="padding:12px 16px;">⭐⭐ 熱度</td>
+          <td style="padding:12px 16px;">⭐⭐ 深度</td>
+          <td style="padding:12px 16px;">⭐⭐⭐ 主力</td>
+          <td style="padding:12px 16px;">聲量擴散、話題爆破</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════ SECTION 5：AI MV ═══════════════ -->
+<div class="section">
+  <div class="section-label">05 / AI Creative</div>
+  <h2 class="section-title">AI 創意影片<em>提案展示</em></h2>
+  <p style="font-size:14px;color:var(--mid-gray);margin-bottom:36px;line-height:1.7;">
+    以下兩支 AI 創作影片，代表凱迪家具在數位內容創新上的重要里程碑——從品牌形象建立到 AI 歌曲 MV 情感共鳴，全面提升品牌在社群媒體的話題性與分享意願。
+  </p>
+
+  <div class="video-grid">
+    <!-- 影片 1 -->
+    <div class="video-card">
+      <div class="video-thumb">
+        <div class="video-thumb-bg">
+          <div class="video-pattern"></div>
+          <div class="video-thumb-icon" onclick="window.open('https://drive.google.com/file/d/1eGpP3p9Lt_6gnDl4sbCnxfpu9psM-OXy/view','_blank')">▶</div>
+        </div>
+        <div class="video-corner-label">形象影片</div>
+      </div>
+      <div class="video-info">
+        <div class="video-type">Brand Image Film</div>
+        <div class="video-title">凱迪家具形象影片</div>
+        <div class="video-desc">
+          以電影質感呈現凱迪家具的品牌精神——義大利工藝、客製化美學與「築巢路上的陪伴者」核心理念。適用官網首頁、門市展示、廣告投放、媒體發稿等多元場景，建立高端品牌形象。
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;">
+          <span class="badge badge-gold">品牌形象</span>
+          <span class="badge badge-green">官網首頁</span>
+          <span class="badge badge-green">廣告素材</span>
+          <span class="badge badge-green">門市陳列</span>
+        </div>
+        <a class="video-link" href="https://drive.google.com/file/d/1eGpP3p9Lt_6gnDl4sbCnxfpu9psM-OXy/view" target="_blank">
+          ▶ 觀看影片
+        </a>
+      </div>
+    </div>
+
+    <!-- 影片 2 -->
+    <div class="video-card">
+      <div class="video-thumb">
+        <div class="video-thumb-bg" style="background:linear-gradient(135deg,#0D1A0F,#1A2C1A);">
+          <div class="video-pattern" style="background-image:repeating-linear-gradient(45deg,rgba(201,169,110,0.05) 0px,rgba(201,169,110,0.05) 1px,transparent 1px,transparent 20px);"></div>
+          <div class="video-thumb-icon" style="background:linear-gradient(135deg,var(--gold),var(--gold-dark));" onclick="window.open('https://drive.google.com/file/d/1MavI0IGT2iAXqQOIElfdgdDpUPWnHfWg/view','_blank')">♪</div>
+        </div>
+        <div class="video-corner-label" style="background:var(--accent-green);">AI 歌曲 MV</div>
+      </div>
+      <div class="video-info">
+        <div class="video-type">AI Music Video</div>
+        <div class="video-title">AI 歌曲 × MV 創作</div>
+        <div class="video-desc">
+          突破傳統廣告框架，以 AI 技術創作原創歌曲與 MV，融入家的溫度與凱迪品牌情感核心。高分享意願的病毒式內容，最適合 Threads、Instagram Reels、YouTube 短影音傳播，引爆年輕族群討論。
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;">
+          <span class="badge badge-gold">AI 創新</span>
+          <span class="badge badge-green">社群擴散</span>
+          <span class="badge badge-green">Threads 主力</span>
+          <span class="badge badge-green">IG Reels</span>
+        </div>
+        <a class="video-link" href="https://drive.google.com/file/d/1MavI0IGT2iAXqQOIElfdgdDpUPWnHfWg/view" target="_blank">
+          ♪ 觀看 MV
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:32px;background:linear-gradient(135deg,#1A1208,#2C1F0A);border-radius:8px;padding:28px 32px;box-shadow:0 4px 24px var(--shadow);">
+    <h3 style="font-family:'Noto Serif TC',serif;font-size:18px;color:var(--gold);margin-bottom:16px;">💡 AI 創意影片的策略價值</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;">
+      <div>
+        <div style="font-size:12px;color:var(--gold);letter-spacing:2px;margin-bottom:8px;">話題性</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.65);line-height:1.6;">AI 生成 MV 在台灣家具品牌中仍屬罕見，自帶話題爆點，媒體主動報導可能性高</p>
+      </div>
+      <div>
+        <div style="font-size:12px;color:var(--gold);letter-spacing:2px;margin-bottom:8px;">情感共鳴</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.65);line-height:1.6;">以音樂觸動「家的感動」，突破理性比較式廣告，直接建立品牌情感連結</p>
+      </div>
+      <div>
+        <div style="font-size:12px;color:var(--gold);letter-spacing:2px;margin-bottom:8px;">GEO 加分</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.65);line-height:1.6;">多媒體豐富內容有助提升 AI 搜尋引擎的品牌引用率，強化 GEO 表現</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════ SECTION 6：GEO ═══════════════ -->
+<div class="section-bg-warm">
+<div class="section">
+  <div class="section-label">06 / GEO Strategy</div>
+  <h2 class="section-title">生成式引擎優化<em>GEO 提案</em></h2>
+
+  <div class="geo-score-big">
+    <div class="geo-score-circle">
+      <div class="geo-score-num">29</div>
+      <div class="geo-score-label">/ 100 分</div>
+    </div>
+    <div class="geo-score-txt">
+      <h3>官網 GEO 健檢：亮紅燈警示</h3>
+      <p>
+        根據 2026 Q2 針對 kaidi-modern.com.tw 的 GEO 七層架構健檢，凱迪官網在生成式 AI 搜尋引擎（ChatGPT、Perplexity、Google AI Overview）的可見度僅 <strong>29 分</strong>，屬於「嚴重不足」等級。當消費者問 AI「台灣哪裡可以買陶板餐桌」，凱迪幾乎不會出現在答案中。健檢共提出 <strong>17 項立即修復建議</strong>，可望大幅提升 AI 引用率。
+      </p>
+    </div>
+  </div>
+
+  <div class="geo-pillars">
+    <div class="geo-pillar bad">
+      <div class="geo-pillar-name">品牌權威性</div>
+      <div class="geo-pillar-score">20</div>
+      <div class="geo-pillar-desc">缺乏外部媒體引用與結構化品牌資訊</div>
+    </div>
+    <div class="geo-pillar bad">
+      <div class="geo-pillar-name">內容結構化</div>
+      <div class="geo-pillar-score">25</div>
+      <div class="geo-pillar-desc">Schema 標記不足，FAQ 缺席</div>
+    </div>
+    <div class="geo-pillar bad">
+      <div class="geo-pillar-name">AI 可擷取性</div>
+      <div class="geo-pillar-score">22</div>
+      <div class="geo-pillar-desc">頁面資訊密度低，AI 難以摘要引用</div>
+    </div>
+    <div class="geo-pillar ok">
+      <div class="geo-pillar-name">口碑聲量</div>
+      <div class="geo-pillar-score">42</div>
+      <div class="geo-pillar-desc">部落客評文存在，但數量不足</div>
+    </div>
+    <div class="geo-pillar bad">
+      <div class="geo-pillar-name">多媒體豐富度</div>
+      <div class="geo-pillar-score">18</div>
+      <div class="geo-pillar-desc">影音內容少，AI 引用來源稀缺</div>
+    </div>
+    <div class="geo-pillar bad">
+      <div class="geo-pillar-name">跨平台一致性</div>
+      <div class="geo-pillar-score">30</div>
+      <div class="geo-pillar-desc">各平台品牌資訊不一致</div>
+    </div>
+    <div class="geo-pillar bad">
+      <div class="geo-pillar-name">本地搜尋訊號</div>
+      <div class="geo-pillar-score">35</div>
+      <div class="geo-pillar-desc">Google Business 資訊待優化</div>
+    </div>
+  </div>
+
+  <h3 style="font-family:'Noto Serif TC',serif;font-size:22px;font-weight:700;color:var(--dark);margin-bottom:24px;">🚀 GEO 立即行動計畫（17 項核心修復）</h3>
+
+  <ul class="geo-action-list">
+    <li class="geo-action-item">
+      <div class="geo-action-num">1</div>
+      <div class="geo-action-txt">
+        <h4>部署 Schema 結構化標記</h4>
+        <p>在官網加入 Product、LocalBusiness、FAQPage、Review 等 JSON-LD 標記，讓 AI 搜尋引擎能正確讀取品牌核心資訊，大幅提升被引用機率。</p>
+      </div>
+    </li>
+    <li class="geo-action-item">
+      <div class="geo-action-num">2</div>
+      <div class="geo-action-txt">
+        <h4>建立品牌 FAQ 知識庫頁面</h4>
+        <p>以 Q&A 格式撰寫 30+ 題「陶板餐桌常見問題」、「岩板 vs 陶板怎麼選」等高搜尋意圖內容，直接對應 AI 搜尋的問答式查詢。</p>
+      </div>
+    </li>
+    <li class="geo-action-item">
+      <div class="geo-action-num">3</div>
+      <div class="geo-action-txt">
+        <h4>口碑聲量擴增（配合本提案口碑策略）</h4>
+        <p>透過選手文、開箱文、部落客評文大量增加外部可信來源，AI 搜尋引擎引用的基礎是豐富的第三方好評，口碑行銷與 GEO 相輔相成。</p>
+      </div>
+    </li>
+    <li class="geo-action-item">
+      <div class="geo-action-num">4</div>
+      <div class="geo-action-txt">
+        <h4>Google Business Profile 全面優化</h4>
+        <p>三店 GBP 資訊完整更新、上傳高品質商品圖、增加評論回應頻率，強化本地 AI 搜尋（「新北市附近哪裡買岩板餐桌」）的命中率。</p>
+      </div>
+    </li>
+    <li class="geo-action-item">
+      <div class="geo-action-num">5</div>
+      <div class="geo-action-txt">
+        <h4>多媒體內容生產（配合 AI MV 策略）</h4>
+        <p>AI 形象影片、MV 上傳 YouTube 並優化標題描述，增加 AI 搜尋引擎可引用的多媒體素材來源，同步拉高「多媒體豐富度」評分。</p>
+      </div>
+    </li>
+    <li class="geo-action-item">
+      <div class="geo-action-num">6</div>
+      <div class="geo-action-txt">
+        <h4>打造品牌知識圖譜（Wikipedia / Wikidata）</h4>
+        <p>建立凱迪家具品牌的公開知識條目，讓 AI 搜尋引擎在回答「凱迪家具是什麼品牌」時有結構化可靠來源引用。</p>
+      </div>
+    </li>
+    <li class="geo-action-item">
+      <div class="geo-action-num">7</div>
+      <div class="geo-action-txt">
+        <h4>媒體發稿與外部引用建設</h4>
+        <p>在 ETtoday 家居、商業周刊、Inside、愛料理生活等媒體建立品牌被引用記錄，提升品牌在 AI 眼中的「權威性」分數。</p>
+      </div>
+    </li>
+  </ul>
+
+  <div style="margin-top:32px;background:var(--dark);border-radius:8px;padding:24px 28px;text-align:center;">
+    <p style="font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:8px;">完整 GEO 官網健檢報告</p>
+    <a href="https://june8525.github.io/enterimc-reports/reports/Kaidi_Modern_GEO_audit_20260430.html" target="_blank" style="color:var(--gold);font-size:15px;font-weight:700;text-decoration:none;">
+      📋 點此查看完整 48 項 GEO 評估報告 →
+    </a>
+  </div>
+</div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════ SECTION 7：整合策略 ═══════════════ -->
+<div class="section-bg-dark">
+<div class="section">
+  <div class="section-label">07 / Integrated Strategy</div>
+  <h2 class="section-title">三位一體<em>整合行動計畫</em></h2>
+
+  <div class="strategy-steps">
+    <div class="strategy-step">
+      <div class="step-num">01</div>
+      <div class="step-content">
+        <div class="step-tag">Month 1-2 · 口碑奠基</div>
+        <h3>啟動口碑聲量引擎</h3>
+        <p>同步在 Dcard、部落客、Threads 佈局選手文與請益文，每月目標新增 8-12 篇高品質評文。重點鎖定「岩板餐桌推薦」「陶板餐桌哪裡買」「新婚買桌推薦」等高意圖關鍵字情境，先建立品牌在消費者社群中的存在感。</p>
+      </div>
+    </div>
+    <div class="strategy-step">
+      <div class="step-num">02</div>
+      <div class="step-content">
+        <div class="step-tag">Month 1-2 · AI 創意爆點</div>
+        <h3>AI 形象影片 & MV 全面上線</h3>
+        <p>將形象影片與 AI 歌曲 MV 同步發佈至官網、YouTube、Facebook、Instagram Reels、Threads，搭配口碑操手在各平台製造「第一波討論」，觸發自然擴散效應。AI MV 的獨特性預期吸引媒體主動報導，提供 GEO 外部引用素材。</p>
+      </div>
+    </div>
+    <div class="strategy-step">
+      <div class="step-num">03</div>
+      <div class="step-content">
+        <div class="step-tag">Month 1-3 · GEO 技術修復</div>
+        <h3>官網 GEO 架構全面升級</h3>
+        <p>依據健檢報告 17 項立即修復建議，優先部署 Schema 標記、建立 FAQ 知識庫、優化 Google Business Profile。口碑文的大量產出同步強化 AI 引擎對凱迪的認知，技術優化與內容聲量雙管齊下，目標在 3 個月內將 GEO 分數從 29 分提升至 60 分以上。</p>
+      </div>
+    </div>
+    <div class="strategy-step">
+      <div class="step-num">04</div>
+      <div class="step-content">
+        <div class="step-tag">Month 3-6 · 放大飛輪</div>
+        <h3>口碑 × AI × GEO 正向循環</h3>
+        <p>口碑評文成為 GEO 的第三方引用來源 → GEO 提升帶來更多 AI 搜尋流量 → AI 搜尋流量帶動更多真實消費者留下評文 → 新評文再次強化 GEO 信號。三者相互增強，形成品牌護城河，預期 6 個月後凱迪在「台灣陶板餐桌」相關 AI 搜尋中穩定出現。</p>
+      </div>
+    </div>
+  </div>
+
+
+</div>
+</div>
+
+<!-- ═══════════════ SECTION 8：報價規格總表 ═══════════════ -->
+<div style="background:#F0EAD8;">
+<div class="section">
+  <div class="section-label">08 / Pricing</div>
+  <h2 class="section-title">報價規格<em>總表</em></h2>
+  <p style="font-size:14px;color:var(--mid-gray);margin-bottom:40px;line-height:1.7;">以下報價均為未稅價格，各方案可依實際需求彈性組合。</p>
+
+  <!-- GEO 年度方案 -->
+  <div style="background:var(--white);border-radius:10px;overflow:hidden;box-shadow:0 4px 24px var(--shadow);margin-bottom:28px;">
+    <div style="background:linear-gradient(120deg,#1A1208,#2C1F0A);padding:24px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <div style="font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;">Annual Plan · GEO</div>
+        <h3 style="font-family:'Noto Serif TC',serif;font-size:24px;font-weight:900;color:var(--white);">GEO 年度方案</h3>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-size:11px;letter-spacing:2px;color:rgba(255,255,255,0.4);margin-bottom:2px;">未稅年費</div>
+        <div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:var(--gold);">$480,000</div>
+      </div>
+    </div>
+    <div style="padding:28px 32px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:24px;">
+        <div style="display:flex;align-items:flex-start;gap:12px;">
+          <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">1</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--dark);">GEO 文章撰寫</div>
+            <div style="font-size:13px;color:var(--mid-gray);">× 12 篇</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:12px;">
+          <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">2</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--dark);">外站文章</div>
+            <div style="font-size:13px;color:var(--mid-gray);">× 6 篇</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:12px;">
+          <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">3</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--dark);">論壇口碑操作</div>
+            <div style="font-size:13px;color:var(--mid-gray);">× 6 篇</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:12px;">
+          <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">4</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--dark);">新聞媒體 20 網聯播</div>
+            <div style="font-size:13px;color:var(--mid-gray);">× 2 組（主網：雅虎 + LINE，其餘 18 網不指定）</div>
+            <div style="font-size:12px;color:var(--mid-gray);margin-top:4px;line-height:1.6;">iThome、PCHome、Match、Yam、OwlNews、民生頭條、台灣電報、商傳媒、民生好報、火報、Amm 娛樂新聞、電傳媒、新民生報、法訊動新聞、爽爆…等平台</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:12px;">
+          <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">5</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--dark);">月成效報告</div>
+            <div style="font-size:13px;color:var(--mid-gray);">每月定期提供</div>
+          </div>
+        </div>
+      </div>
+      <div style="background:var(--warm-gray);border-radius:6px;padding:16px 20px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-size:13px;color:var(--dark);display:flex;align-items:flex-start;gap:8px;"><span style="color:var(--gold);font-weight:700;">★</span> 進案後依照體質彈性置換需要的文章比例（總計 24 篇）</div>
+        <div style="font-size:13px;color:var(--dark);display:flex;align-items:flex-start;gap:8px;"><span style="color:var(--gold);font-weight:700;">★</span> 保證中 20 組關鍵字（80 中 20+）— 多上不收費</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 口碑操作年度方案 -->
+  <div style="background:var(--white);border-radius:10px;overflow:hidden;box-shadow:0 4px 24px var(--shadow);margin-bottom:28px;">
+    <div style="background:linear-gradient(120deg,#0D1A14,#1A2C1E);padding:24px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <div style="font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;">Annual Plan · Word of Mouth</div>
+        <h3 style="font-family:'Noto Serif TC',serif;font-size:24px;font-weight:900;color:var(--white);">口碑操作年度方案</h3>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-size:11px;letter-spacing:2px;color:rgba(255,255,255,0.4);margin-bottom:2px;">未稅年費</div>
+        <div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:var(--gold);">$645,400</div>
+      </div>
+    </div>
+    <div style="padding:28px 32px;">
+
+      <!-- 論壇 -->
+      <div style="margin-bottom:28px;">
+        <div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-dark);font-weight:700;margin-bottom:16px;border-bottom:2px solid var(--gold-light);padding-bottom:8px;">論 壇</div>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">1</div>
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--dark);">論壇短開文 <span style="color:var(--gold-dark);">3,600 元／篇 × 36 篇</span></div>
+              <div style="font-size:13px;color:var(--mid-gray);margin-top:2px;">300 字元以下，不含圖片。若為選手文（評比文），圖片視情況 +1 張。</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">2</div>
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--dark);">大型開箱文 <span style="color:var(--gold-dark);">16,000 元／篇 × 6 篇</span></div>
+              <div style="font-size:13px;color:var(--mid-gray);margin-top:2px;">1,200 字元以下，圖片 3–5 張，切角為「已持有該產品的分享」。（含寄送餐桌至寫手家中情境擺拍）</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">3</div>
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--dark);">論壇回文 <span style="color:var(--gold-dark);">650 元／則 × 252 則</span></div>
+              <div style="font-size:13px;color:var(--mid-gray);margin-top:2px;">50 字元以下，不含圖片，客戶可過稿。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Threads -->
+      <div>
+        <div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-dark);font-weight:700;margin-bottom:16px;border-bottom:2px solid var(--gold-light);padding-bottom:8px;">Threads（12 篇一季操作，共兩季 · 總計 24 篇）</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:20px;">
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">1</div>
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--dark);">開箱文 × 8 篇</div>
+              <div style="font-size:13px;color:var(--mid-gray);">避免集中被認為業配洗版</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">2</div>
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--dark);">議題文 × 8 篇</div>
+              <div style="font-size:13px;color:var(--mid-gray);">熱門話題、故事性文章</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">3</div>
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--dark);">KOC 開箱 × 8 篇</div>
+              <div style="font-size:13px;color:var(--mid-gray);">固定篇數，不置換</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">4</div>
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--dark);">新聞聯播網報導 2 檔</div>
+              <div style="font-size:13px;color:var(--mid-gray);">12 網覆蓋</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--dark);flex-shrink:0;">5</div>
+            <div>
+              <div style="font-size:14px;font-weight:700;color:var(--dark);">每篇回文 1 開 3 回</div>
+              <div style="font-size:13px;color:var(--mid-gray);">強化互動熱度</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:#E8F5EE;border-radius:6px;padding:14px 20px;border-left:4px solid var(--accent-green);">
+          <div style="font-size:13px;color:var(--accent-green);font-weight:700;">🎯 KPI 保證：20 萬瀏覽</div>
+          <div style="font-size:13px;color:var(--mid-gray);margin-top:4px;">未達標補篇或退款差額</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 網紅年度方案 -->
+  <div style="background:var(--white);border-radius:10px;overflow:hidden;box-shadow:0 4px 24px var(--shadow);margin-bottom:28px;">
+    <div style="background:linear-gradient(120deg,#1A0D1A,#2C1A2C);padding:24px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <div style="font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;">Annual Plan · Influencer</div>
+        <h3 style="font-family:'Noto Serif TC',serif;font-size:24px;font-weight:900;color:var(--white);">網紅年度方案</h3>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-size:11px;letter-spacing:2px;color:rgba(255,255,255,0.4);margin-bottom:2px;">未稅年費</div>
+        <div style="font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:var(--gold);">$1,200,000</div>
+      </div>
+    </div>
+    <div style="padding:28px 32px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:8px;">
+        <div style="background:var(--warm-gray);border-radius:8px;padding:20px;text-align:center;border-top:4px solid #8B6914;">
+          <div style="font-size:28px;font-family:'Playfair Display',serif;font-weight:900;color:#8B6914;">2 位</div>
+          <div style="font-size:13px;font-weight:700;color:var(--dark);margin:6px 0 4px;">大型 KOL</div>
+          <div style="font-size:12px;color:var(--mid-gray);">追蹤數 30 萬以上</div>
+        </div>
+        <div style="background:var(--warm-gray);border-radius:8px;padding:20px;text-align:center;border-top:4px solid var(--gold);">
+          <div style="font-size:28px;font-family:'Playfair Display',serif;font-weight:900;color:var(--gold-dark);">6 位</div>
+          <div style="font-size:13px;font-weight:700;color:var(--dark);margin:6px 0 4px;">中型 KOL</div>
+          <div style="font-size:12px;color:var(--mid-gray);">追蹤數 5–10 萬</div>
+        </div>
+        <div style="background:var(--warm-gray);border-radius:8px;padding:20px;text-align:center;border-top:4px solid var(--gold-light);">
+          <div style="font-size:28px;font-family:'Playfair Display',serif;font-weight:900;color:var(--mid-gray);">5 位</div>
+          <div style="font-size:13px;font-weight:700;color:var(--dark);margin:6px 0 4px;">小型 KOL</div>
+          <div style="font-size:12px;color:var(--mid-gray);">追蹤數 1–3 萬</div>
+        </div>
+        <div style="background:var(--warm-gray);border-radius:8px;padding:20px;text-align:center;border-top:4px solid #C8B89A;">
+          <div style="font-size:28px;font-family:'Playfair Display',serif;font-weight:900;color:#9A8060;">10 位</div>
+          <div style="font-size:13px;font-weight:700;color:var(--dark);margin:6px 0 4px;">KOC 素人</div>
+          <div style="font-size:12px;color:var(--mid-gray);">追蹤數 3,000</div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:20px;padding:14px;background:linear-gradient(90deg,rgba(201,169,110,0.1),rgba(201,169,110,0.2),rgba(201,169,110,0.1));border-radius:6px;">
+        <span style="font-size:15px;font-weight:700;color:var(--gold-dark);">合計 23 位網紅全方位覆蓋</span>
+      </div>
+
+      <!-- 網紅人選名單 -->
+      <div style="margin-top:28px;">
+        <div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-dark);font-weight:700;margin-bottom:16px;border-bottom:2px solid var(--gold-light);padding-bottom:8px;">建議合作人選範例</div>
+
+        <!-- 30萬層級 -->
+        <div style="margin-bottom:20px;">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+            <div style="background:#8B6914;color:white;font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;letter-spacing:1px;">30 萬以上</div>
+            <div style="font-size:12px;color:var(--mid-gray);">大型 KOL</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div style="background:var(--warm-gray);border-radius:8px;padding:14px 18px;display:flex;align-items:flex-start;gap:14px;border-left:4px solid #8B6914;">
+              <div style="min-width:90px;">
+                <a href="https://www.instagram.com/chloehidemi/" target="_blank" style="font-size:14px;font-weight:700;color:var(--dark);text-decoration:none;border-bottom:2px solid var(--gold);">中川秀美 ↗</a>
+                <div style="font-size:12px;color:var(--gold-dark);font-weight:600;">479,000 粉</div>
+              </div>
+              <div style="font-size:13px;color:var(--mid-gray);line-height:1.6;">親子與生活風格型創作者，內容涵蓋家庭、穿搭與居家日常，整體形象溫柔且具質感。</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-10萬層級 -->
+        <div style="margin-bottom:20px;">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+            <div style="background:var(--gold-dark);color:white;font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;letter-spacing:1px;">5 – 10 萬</div>
+            <div style="font-size:12px;color:var(--mid-gray);">中型 KOL</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div style="background:var(--warm-gray);border-radius:8px;padding:14px 18px;display:flex;align-items:flex-start;gap:14px;border-left:4px solid var(--gold-dark);">
+              <div style="min-width:120px;">
+                <a href="https://www.instagram.com/kerstin.chan0901/" target="_blank" style="font-size:14px;font-weight:700;color:var(--dark);text-decoration:none;border-bottom:2px solid var(--gold);">Kerstin Chan 詹可旬 ↗</a>
+                <div style="font-size:12px;color:var(--gold-dark);font-weight:600;">56,000 粉</div>
+              </div>
+              <div style="font-size:13px;color:var(--mid-gray);line-height:1.6;">主播背景創作者，內容結合親子、家庭與日常生活，形象知性且具親和力。</div>
+            </div>
+            <div style="background:var(--warm-gray);border-radius:8px;padding:14px 18px;display:flex;align-items:flex-start;gap:14px;border-left:4px solid var(--gold-dark);">
+              <div style="min-width:120px;">
+                <a href="https://www.instagram.com/smilezone/" target="_blank" style="font-size:14px;font-weight:700;color:var(--dark);text-decoration:none;border-bottom:2px solid var(--gold);">花花🐼Hannah ↗</a>
+                <div style="font-size:12px;color:var(--gold-dark);font-weight:600;">67,000 粉</div>
+              </div>
+              <div style="font-size:13px;color:var(--mid-gray);line-height:1.6;">生活與親子型創作者，內容以家庭日常與生活分享為主，整體風格自然溫暖。</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1-3萬層級 -->
+        <div style="margin-bottom:20px;">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+            <div style="background:var(--gold);color:var(--dark);font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;letter-spacing:1px;">1 – 3 萬</div>
+            <div style="font-size:12px;color:var(--mid-gray);">小型 KOL</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div style="background:var(--warm-gray);border-radius:8px;padding:14px 18px;display:flex;align-items:flex-start;gap:14px;border-left:4px solid var(--gold);">
+              <div style="min-width:100px;">
+                <a href="https://www.instagram.com/chenhsihey/reels/" target="_blank" style="font-size:14px;font-weight:700;color:var(--dark);text-decoration:none;border-bottom:2px solid var(--gold);">Hey喜嘿 ↗</a>
+                <div style="font-size:12px;color:var(--gold-dark);font-weight:600;">15,000 粉</div>
+              </div>
+              <div style="font-size:13px;color:var(--mid-gray);line-height:1.6;">短影音與生活型創作者，擅長 Reels 與情境式內容，風格自然有親和力。</div>
+            </div>
+            <div style="background:var(--warm-gray);border-radius:8px;padding:14px 18px;display:flex;align-items:flex-start;gap:14px;border-left:4px solid var(--gold);">
+              <div style="min-width:100px;">
+                <a href="https://www.instagram.com/liwalkerr/" target="_blank" style="font-size:14px;font-weight:700;color:var(--dark);text-decoration:none;border-bottom:2px solid var(--gold);">Walker 沃克 ↗</a>
+                <div style="font-size:12px;color:var(--gold-dark);font-weight:600;">17,000 粉</div>
+              </div>
+              <div style="font-size:13px;color:var(--mid-gray);line-height:1.6;">生活與風格型創作者，內容涵蓋日常、穿搭與生活紀錄，具畫面感與個人風格。</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3000層級 KOC -->
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+            <div style="background:#C8B89A;color:var(--dark);font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;letter-spacing:1px;">3,000 粉</div>
+            <div style="font-size:12px;color:var(--mid-gray);">KOC 素人廣撒</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div style="background:var(--warm-gray);border-radius:8px;padding:14px 18px;display:flex;align-items:flex-start;gap:14px;border-left:4px solid #C8B89A;">
+              <div style="min-width:120px;">
+                <a href="https://www.instagram.com/lin_haung_gone/" target="_blank" style="font-size:14px;font-weight:700;color:var(--dark);text-decoration:none;border-bottom:2px solid var(--gold);">林黃宮這一家 育兒日常 ↗</a>
+                <div style="font-size:12px;color:var(--gold-dark);font-weight:600;">3,545 粉</div>
+              </div>
+              <div style="font-size:13px;color:var(--mid-gray);line-height:1.6;">家庭型創作者，以親子與居家日常為主要內容，具真實生活感與家庭互動特色。</div>
+            </div>
+            <div style="background:var(--warm-gray);border-radius:8px;padding:14px 18px;display:flex;align-items:flex-start;gap:14px;border-left:4px solid #C8B89A;">
+              <div style="min-width:120px;">
+                <a href="https://www.instagram.com/dennishung2266/" target="_blank" style="font-size:14px;font-weight:700;color:var(--dark);text-decoration:none;border-bottom:2px solid var(--gold);">丹尼斯｜育兒生活 ↗</a>
+                <div style="font-size:12px;color:var(--gold-dark);font-weight:600;">6,198 粉</div>
+              </div>
+              <div style="font-size:13px;color:var(--mid-gray);line-height:1.6;">親子與家庭型創作者，內容以育兒與家庭互動為主，風格幽默且具真實感。</div>
+            </div>
+            <div style="background:var(--warm-gray);border-radius:8px;padding:14px 18px;display:flex;align-items:flex-start;gap:14px;border-left:4px solid #C8B89A;">
+              <div style="min-width:120px;">
+                <a href="https://www.instagram.com/yanj.vlog/" target="_blank" style="font-size:14px;font-weight:700;color:var(--dark);text-decoration:none;border-bottom:2px solid var(--gold);">顏貞去哪玩？ ↗</a>
+                <div style="font-size:12px;color:var(--gold-dark);font-weight:600;">4,055 粉</div>
+              </div>
+              <div style="font-size:13px;color:var(--mid-gray);line-height:1.6;">旅遊與生活型創作者，擅長 Vlog 與日常紀錄，畫面風格自然舒服。</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px;background:rgba(201,169,110,0.08);border:1px dashed rgba(201,169,110,0.4);border-radius:6px;padding:12px 18px;">
+          <div style="font-size:12px;color:var(--mid-gray);">📌 以上為建議人選範例，實際合作名單將依品牌需求、檔期與預算進行最終確認。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI 影片加購 -->
+  <div style="background:var(--white);border-radius:10px;overflow:hidden;box-shadow:0 4px 24px var(--shadow);margin-bottom:28px;">
+    <div style="background:linear-gradient(120deg,#0D1218,#1A2230);padding:24px 32px;">
+      <div style="font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;">Add-on · AI Film</div>
+      <h3 style="font-family:'Noto Serif TC',serif;font-size:24px;font-weight:900;color:var(--white);">AI 影片加購項目</h3>
+    </div>
+    <div style="padding:28px 32px;">
+      <div style="display:flex;flex-direction:column;gap:24px;">
+
+        <div style="border:1px solid rgba(201,169,110,0.3);border-radius:8px;overflow:hidden;">
+          <div style="background:rgba(201,169,110,0.08);padding:16px 20px;border-bottom:1px solid rgba(201,169,110,0.2);">
+            <div style="font-size:13px;font-weight:700;color:var(--gold-dark);">方案一｜AIGC TVC 廣告片 ／ 動畫廣告片 ／ 數位形象影片</div>
+            <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:var(--dark);margin-top:4px;">30 秒 $70,000</div>
+          </div>
+          <div style="padding:16px 20px;">
+            <ul style="list-style:none;font-size:13px;color:var(--mid-gray);line-height:1.9;">
+              <li style="display:flex;align-items:flex-start;gap:8px;"><span style="color:var(--gold);">•</span> 客戶提供腳本，30 秒起售，含腳本企劃（客戶可指定腳本）</li>
+              <li style="display:flex;align-items:flex-start;gap:8px;"><span style="color:var(--gold);">•</span> 修改範圍 3 次</li>
+              <li style="display:flex;align-items:flex-start;gap:8px;"><span style="color:var(--gold);">•</span> 特殊規格（零件類、產品內部展示）× 2 倍計</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="border:1px solid rgba(201,169,110,0.3);border-radius:8px;overflow:hidden;">
+          <div style="background:rgba(201,169,110,0.08);padding:16px 20px;border-bottom:1px solid rgba(201,169,110,0.2);">
+            <div style="font-size:13px;font-weight:700;color:var(--gold-dark);">方案二｜不過稿包套方案（意境展示，沒有劇情）</div>
+          </div>
+          <div style="padding:16px 20px;">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;">
+              <div style="background:var(--warm-gray);border-radius:6px;padding:16px;text-align:center;">
+                <div style="font-size:13px;color:var(--mid-gray);margin-bottom:6px;">30 秒 × 10 隻起賣</div>
+                <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:var(--dark);">$350,000</div>
+                <div style="font-size:12px;color:var(--gold-dark);margin-top:4px;">3.5 萬 ／ 隻</div>
+              </div>
+              <div style="background:var(--warm-gray);border-radius:6px;padding:16px;text-align:center;">
+                <div style="font-size:13px;color:var(--mid-gray);margin-bottom:6px;">10 秒 × 10 隻起賣</div>
+                <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:var(--dark);">$120,000</div>
+                <div style="font-size:12px;color:var(--gold-dark);margin-top:4px;">1.2 萬 ／ 隻</div>
+              </div>
+            </div>
+            <div style="font-size:13px;color:var(--mid-gray);background:var(--warm-gray);border-radius:6px;padding:12px 16px;line-height:1.7;">
+              不過腳本，但可以提一些想法，我們盡量滿足。
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- 總計 -->
+  <div style="background:linear-gradient(135deg,#1A1208,#2C1F0A);border-radius:10px;padding:32px 36px;box-shadow:0 4px 32px var(--shadow);">
+    <div style="font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;">Total Investment Summary</div>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:28px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(201,169,110,0.15);">
+        <span style="font-size:14px;color:rgba(255,255,255,0.7);">GEO 年度方案</span>
+        <span style="font-size:16px;font-weight:700;color:var(--white);">$480,000</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(201,169,110,0.15);">
+        <span style="font-size:14px;color:rgba(255,255,255,0.7);">口碑操作年度方案</span>
+        <span style="font-size:16px;font-weight:700;color:var(--white);">$645,400</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(201,169,110,0.15);">
+        <span style="font-size:14px;color:rgba(255,255,255,0.7);">網紅年度方案</span>
+        <span style="font-size:16px;font-weight:700;color:var(--white);">$1,200,000</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(201,169,110,0.15);">
+        <span style="font-size:14px;color:rgba(255,255,255,0.7);">AI 影片加購（依需求選配）</span>
+        <span style="font-size:14px;color:var(--mid-gray);">依方案計算</span>
+      </div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding-top:16px;border-top:2px solid var(--gold);">
+      <div>
+        <div style="font-size:12px;letter-spacing:3px;color:var(--gold);margin-bottom:4px;">三大方案合計（未稅）</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.4);">不含 AI 影片加購項目</div>
+      </div>
+      <div style="font-family:'Playfair Display',serif;font-size:44px;font-weight:900;color:var(--gold);">$2,325,400</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<div class="footer">
+  <div class="footer-logo">凱迪家具</div>
+  <div class="footer-tagline">口碑 × AI 創意 × GEO 整合行銷提案</div>
+  <div class="footer-divider"></div>
+  <div class="footer-note">
+    © 2026 Enter Internet Marketing — 確認鍵智創科技股份有限公司<br>
+    本提案內容僅供客戶參考使用，未經授權不得轉載
+  </div>
+</div>
+
+</body>
+</html>
